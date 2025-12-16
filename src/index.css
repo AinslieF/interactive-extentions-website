@@ -1,0 +1,36 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  overflow-y: auto;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+body.dark {
+  background: radial-gradient(ellipse at 20% 10%, rgba(12,30,53,0.6) 0%, transparent 25%),
+              radial-gradient(ellipse at 90% 90%, rgba(8,12,24,0.6) 0%, transparent 20%),
+              linear-gradient(180deg, #071226 0%, #0f2036 100%);
+  color: #fff;
+}
+
+body.light {
+  background: radial-gradient(ellipse at 20% 10%, rgba(248,250,252,0.6) 0%, transparent 25%),
+              radial-gradient(ellipse at 90% 90%, rgba(229,231,235,0.6) 0%, transparent 20%),
+              linear-gradient(180deg, #f8fafc 0%, #e5e7eb 100%);
+  color: #111827;
+}
